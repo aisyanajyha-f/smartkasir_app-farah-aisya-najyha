@@ -47,7 +47,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
     return Scaffold(
       backgroundColor: const Color(0xFFFBCFE8), // Pink Muda Soft
       body: Center(
-        child: Column(
+         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             // Ikon Aplikasi dengan Latar Belakang Lingkaran Putih
